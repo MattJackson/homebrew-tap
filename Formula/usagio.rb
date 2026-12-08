@@ -1,9 +1,9 @@
 class Usagio < Formula
   desc "AI coding CLI usage from the menu bar, instant switch, auto-swap"
   homepage "https://usagio.dev"
-  url "https://github.com/MattJackson/usagio/releases/download/v1.2.0/usagio-v1.2.0-universal-apple-darwin.tar.gz"
-  version "1.2.0"
-  sha256 "1520529dce92a3b1379278139fb2149ab3947088715db72f8cae85b220f16a12"
+  url "https://github.com/MattJackson/usagio/releases/download/v1.2.1/usagio-v1.2.1-universal-apple-darwin.tar.gz"
+  version "1.2.1"
+  sha256 "a8ed9ef401fc6fe3c8b6c938a8fad8de094a86bcd00925f67907a0d95352fd33"
   license "MIT"
 
   # Migration of prior `claude-usage` installs is handled by
